@@ -1,0 +1,164 @@
+{
+  "pesos": "runs/detect/red_cars/weights/best.pt",
+  "clase": "automovil_rojo",
+  "metricas_yolo_en_prueba": {
+    "metrics/precision(B)": 0.916217338521605,
+    "metrics/recall(B)": 0.9946080622592601,
+    "metrics/mAP50(B)": 0.9649999999999999,
+    "metrics/mAP50-95(B)": 0.8372196969696969,
+    "fitness": 0.8372196969696969
+  },
+  "validacion": {
+    "imagenes": 72,
+    "imagenes_positivas": 8,
+    "por_confianza": {
+      "0.25": {
+        "verdaderos_positivos": 8,
+        "falsos_positivos": 5,
+        "falsos_negativos": 0,
+        "negativos_con_deteccion": 4,
+        "f1": 0.7619,
+        "negativos_con_deteccion_por_tipo": {
+          "vehiculo_fuera_de_clase": 4
+        }
+      },
+      "0.35": {
+        "verdaderos_positivos": 8,
+        "falsos_positivos": 5,
+        "falsos_negativos": 0,
+        "negativos_con_deteccion": 4,
+        "f1": 0.7619,
+        "negativos_con_deteccion_por_tipo": {
+          "vehiculo_fuera_de_clase": 4
+        }
+      },
+      "0.45": {
+        "verdaderos_positivos": 8,
+        "falsos_positivos": 5,
+        "falsos_negativos": 0,
+        "negativos_con_deteccion": 4,
+        "f1": 0.7619,
+        "negativos_con_deteccion_por_tipo": {
+          "vehiculo_fuera_de_clase": 4
+        }
+      },
+      "0.5": {
+        "verdaderos_positivos": 8,
+        "falsos_positivos": 3,
+        "falsos_negativos": 0,
+        "negativos_con_deteccion": 3,
+        "f1": 0.8421,
+        "negativos_con_deteccion_por_tipo": {
+          "vehiculo_fuera_de_clase": 3
+        }
+      },
+      "0.6": {
+        "verdaderos_positivos": 8,
+        "falsos_positivos": 3,
+        "falsos_negativos": 0,
+        "negativos_con_deteccion": 3,
+        "f1": 0.8421,
+        "negativos_con_deteccion_por_tipo": {
+          "vehiculo_fuera_de_clase": 3
+        }
+      },
+      "0.7": {
+        "verdaderos_positivos": 8,
+        "falsos_positivos": 1,
+        "falsos_negativos": 0,
+        "negativos_con_deteccion": 1,
+        "f1": 0.9412,
+        "negativos_con_deteccion_por_tipo": {
+          "vehiculo_fuera_de_clase": 1
+        }
+      },
+      "0.8": {
+        "verdaderos_positivos": 4,
+        "falsos_positivos": 0,
+        "falsos_negativos": 4,
+        "negativos_con_deteccion": 0,
+        "f1": 0.6667,
+        "negativos_con_deteccion_por_tipo": {}
+      }
+    }
+  },
+  "prueba": {
+    "imagenes": 55,
+    "imagenes_positivas": 11,
+    "por_confianza": {
+      "0.25": {
+        "verdaderos_positivos": 11,
+        "falsos_positivos": 3,
+        "falsos_negativos": 0,
+        "negativos_con_deteccion": 3,
+        "f1": 0.88,
+        "negativos_con_deteccion_por_tipo": {
+          "vehiculo_fuera_de_clase": 2,
+          "otro_color": 1
+        }
+      },
+      "0.35": {
+        "verdaderos_positivos": 11,
+        "falsos_positivos": 3,
+        "falsos_negativos": 0,
+        "negativos_con_deteccion": 3,
+        "f1": 0.88,
+        "negativos_con_deteccion_por_tipo": {
+          "vehiculo_fuera_de_clase": 2,
+          "otro_color": 1
+        }
+      },
+      "0.45": {
+        "verdaderos_positivos": 11,
+        "falsos_positivos": 3,
+        "falsos_negativos": 0,
+        "negativos_con_deteccion": 3,
+        "f1": 0.88,
+        "negativos_con_deteccion_por_tipo": {
+          "vehiculo_fuera_de_clase": 2,
+          "otro_color": 1
+        }
+      },
+      "0.5": {
+        "verdaderos_positivos": 11,
+        "falsos_positivos": 3,
+        "falsos_negativos": 0,
+        "negativos_con_deteccion": 3,
+        "f1": 0.88,
+        "negativos_con_deteccion_por_tipo": {
+          "vehiculo_fuera_de_clase": 2,
+          "otro_color": 1
+        }
+      },
+      "0.6": {
+        "verdaderos_positivos": 11,
+        "falsos_positivos": 2,
+        "falsos_negativos": 0,
+        "negativos_con_deteccion": 2,
+        "f1": 0.9167,
+        "negativos_con_deteccion_por_tipo": {
+          "vehiculo_fuera_de_clase": 1,
+          "otro_color": 1
+        }
+      },
+      "0.7": {
+        "verdaderos_positivos": 9,
+        "falsos_positivos": 0,
+        "falsos_negativos": 2,
+        "negativos_con_deteccion": 0,
+        "f1": 0.9,
+        "negativos_con_deteccion_por_tipo": {}
+      },
+      "0.8": {
+        "verdaderos_positivos": 9,
+        "falsos_positivos": 0,
+        "falsos_negativos": 2,
+        "negativos_con_deteccion": 0,
+        "f1": 0.9,
+        "negativos_con_deteccion_por_tipo": {}
+      }
+    }
+  },
+  "confianza_predeterminada_camara": 0.7,
+  "verificacion": "Se cargó el modelo predeterminado y se dibujó una detección en un fotograma de prueba."
+}

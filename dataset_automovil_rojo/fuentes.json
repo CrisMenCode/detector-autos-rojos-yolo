@@ -1,0 +1,2885 @@
+{
+  "imagenes": [
+    {
+      "imagen": "test/images/02299f3e37_jpg.rf.997ff26d6af3e141b562178a26f9efb0.jpg",
+      "fuente": "roboflow",
+      "particion_original": "test",
+      "grupo_original": "02299f3e37_jpg",
+      "tipo": "vehiculo_fuera_de_clase",
+      "recuadros": 0
+    },
+    {
+      "imagen": "test/images/028a986c8c_jpg.rf.d3b727243b856f6700aa8ea8136f53cf.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "028a986c8c_jpg",
+      "tipo": "automovil_rojo",
+      "recuadros": 1
+    },
+    {
+      "imagen": "test/images/0795f99cbb_jpg.rf.760ab835670ea4e83167202702d91ca6.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "0795f99cbb_jpg",
+      "tipo": "automovil_rojo",
+      "recuadros": 1
+    },
+    {
+      "imagen": "test/images/099aee3195_jpg.rf.a8f2193bf2f2f26f2e4750f11f37c99d.jpg",
+      "fuente": "roboflow",
+      "particion_original": "test",
+      "grupo_original": "099aee3195_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "test/images/09d5983265_jpg.rf.1dc9a20f6755e490811accddac69c5a9.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "09d5983265_jpg",
+      "tipo": "automovil_rojo",
+      "recuadros": 1
+    },
+    {
+      "imagen": "test/images/09ea952ed3_jpg.rf.45d67c4a2ae836c5e97dbd49b34b4c65.jpg",
+      "fuente": "roboflow",
+      "particion_original": "test",
+      "grupo_original": "09ea952ed3_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "test/images/0b2aa65ace_jpg.rf.546d2239c2adf2b6d7bf27c2db00bdee.jpg",
+      "fuente": "roboflow",
+      "particion_original": "test",
+      "grupo_original": "0b2aa65ace_jpg",
+      "tipo": "vehiculo_fuera_de_clase",
+      "recuadros": 0
+    },
+    {
+      "imagen": "test/images/0c09b94122_jpg.rf.f65e9df230d5cc03dd3e8aa27792e429.jpg",
+      "fuente": "roboflow",
+      "particion_original": "test",
+      "grupo_original": "0c09b94122_jpg",
+      "tipo": "automovil_rojo",
+      "recuadros": 1
+    },
+    {
+      "imagen": "test/images/0cb978513d_jpg.rf.3b03aca1959760b559e175b809c33f28.jpg",
+      "fuente": "roboflow",
+      "particion_original": "test",
+      "grupo_original": "0cb978513d_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "test/images/0d9d806e0d_jpg.rf.339c9acbc32d35efbe9b77b260a88c84.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "0d9d806e0d_jpg",
+      "tipo": "automovil_rojo",
+      "recuadros": 1
+    },
+    {
+      "imagen": "test/images/0df8f813a2_jpg.rf.4ed18ba634415f70da31b30a69afce80.jpg",
+      "fuente": "roboflow",
+      "particion_original": "test",
+      "grupo_original": "0df8f813a2_jpg",
+      "tipo": "vehiculo_fuera_de_clase",
+      "recuadros": 0
+    },
+    {
+      "imagen": "test/images/10a53dae3a-Copy_jpg.rf.079bf8c720b97a1471d6a4f15f513d92.jpg",
+      "fuente": "roboflow",
+      "particion_original": "test",
+      "grupo_original": "10a53dae3a-Copy_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "test/images/11b1ab52a3_jpg.rf.c7aa3121c91453c7f68da65d0f451d26.jpg",
+      "fuente": "roboflow",
+      "particion_original": "test",
+      "grupo_original": "11b1ab52a3_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "test/images/15f74a2083_jpg.rf.c970e0cda74da31096a63d15fea9d561.jpg",
+      "fuente": "roboflow",
+      "particion_original": "test",
+      "grupo_original": "15f74a2083_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "test/images/16ccc9c451_jpg.rf.3873d39c5802c49b905b9295558cb251.jpg",
+      "fuente": "roboflow",
+      "particion_original": "test",
+      "grupo_original": "16ccc9c451_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "test/images/1aee01a7b0_jpg.rf.a6796f45a17b44fc9141c18cf7250e67.jpg",
+      "fuente": "roboflow",
+      "particion_original": "test",
+      "grupo_original": "1aee01a7b0_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "test/images/1be11a2722_jpg.rf.b255b681d62a45d59837561448eaaf17.jpg",
+      "fuente": "roboflow",
+      "particion_original": "test",
+      "grupo_original": "1be11a2722_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "test/images/1e49fa29ab_jpg.rf.219435ca7850031c601f42dac7efbb82.jpg",
+      "fuente": "roboflow",
+      "particion_original": "test",
+      "grupo_original": "1e49fa29ab_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "test/images/2870dbf1e7_jpg.rf.91aee32f19d3d93ed1378a2457546189.jpg",
+      "fuente": "roboflow",
+      "particion_original": "test",
+      "grupo_original": "2870dbf1e7_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "test/images/2d0e6d7175_jpg.rf.71149de86f247d943f1c797a741be0c7.jpg",
+      "fuente": "roboflow",
+      "particion_original": "test",
+      "grupo_original": "2d0e6d7175_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "test/images/2dcd5a2ed0_jpg.rf.594f03099f25588dfd321ed26c1ff502.jpg",
+      "fuente": "roboflow",
+      "particion_original": "test",
+      "grupo_original": "2dcd5a2ed0_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "test/images/2e73dd1f71_jpg.rf.2795891fef0214ab6c5e86d22d19f0af.jpg",
+      "fuente": "roboflow",
+      "particion_original": "test",
+      "grupo_original": "2e73dd1f71_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "test/images/2fe07bcd62_jpg.rf.235198e2ebc58d014e8422f95e6ab1d3.jpg",
+      "fuente": "roboflow",
+      "particion_original": "test",
+      "grupo_original": "2fe07bcd62_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "test/images/3af3a2d4d8_jpg.rf.cb20595c8999a4fd7d2627c8ff56757e.jpg",
+      "fuente": "roboflow",
+      "particion_original": "test",
+      "grupo_original": "3af3a2d4d8_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "test/images/3dc0a58c22_jpg.rf.5913e30e1b372b462067665954af45f6.jpg",
+      "fuente": "roboflow",
+      "particion_original": "test",
+      "grupo_original": "3dc0a58c22_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "test/images/3f0ff1a542_jpg.rf.1395c8bd9de0d7ac3bd11acc19bb716f.jpg",
+      "fuente": "roboflow",
+      "particion_original": "test",
+      "grupo_original": "3f0ff1a542_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "test/images/490db07f22_jpg.rf.f99bc344f33fc49f97b0ea5afc4cf3ae.jpg",
+      "fuente": "roboflow",
+      "particion_original": "test",
+      "grupo_original": "490db07f22_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "test/images/67c9f96161_jpg.rf.88612e2fa0121ed2523f96596e27a960.jpg",
+      "fuente": "roboflow",
+      "particion_original": "test",
+      "grupo_original": "67c9f96161_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "test/images/6da7270a06_jpg.rf.5e4c882add070bc0828d7877be158bf7.jpg",
+      "fuente": "roboflow",
+      "particion_original": "test",
+      "grupo_original": "6da7270a06_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "test/images/6ff197766a_jpg.rf.33b527060170b8ebc1d66fdd8817ae7f.jpg",
+      "fuente": "roboflow",
+      "particion_original": "test",
+      "grupo_original": "6ff197766a_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "test/images/9ddbbf6cdd_jpg.rf.dd6d1946597974935ea9f338f47c5247.jpg",
+      "fuente": "roboflow",
+      "particion_original": "test",
+      "grupo_original": "9ddbbf6cdd_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "test/images/black_1024_jpg.rf.ddc1d0b74dce0de057904c756e823424.jpg",
+      "fuente": "roboflow",
+      "particion_original": "test",
+      "grupo_original": "black_1024_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "test/images/black_1041_jpg.rf.d3737456c540df67f5948480b41b4dcb.jpg",
+      "fuente": "roboflow",
+      "particion_original": "test",
+      "grupo_original": "black_1041_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "test/images/blue_1010_jpg.rf.9a7de3b46374dafce10759e855681de5.jpg",
+      "fuente": "roboflow",
+      "particion_original": "test",
+      "grupo_original": "blue_1010_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "test/images/blue_1060_jpg.rf.048bd0de573d6e11e1a7dbcf00c0c2ca.jpg",
+      "fuente": "roboflow",
+      "particion_original": "test",
+      "grupo_original": "blue_1060_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "test/images/blue_1069_jpg.rf.c974e4b42572698f1a51f162da0ce8d4.jpg",
+      "fuente": "roboflow",
+      "particion_original": "test",
+      "grupo_original": "blue_1069_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "test/images/blue_1078_jpg.rf.d699bddaa6dda197ccca9ebdf122e442.jpg",
+      "fuente": "roboflow",
+      "particion_original": "test",
+      "grupo_original": "blue_1078_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "test/images/ffc8545340_jpg.rf.140870eedfc0ac37e3f04ebc670f7c2b.jpg",
+      "fuente": "roboflow",
+      "particion_original": "test",
+      "grupo_original": "ffc8545340_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "test/images/gray_1818_jpg.rf.48175bc0935935e91185adeea0ab4cc3.jpg",
+      "fuente": "roboflow",
+      "particion_original": "test",
+      "grupo_original": "gray_1818_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "test/images/gray_2015_jpg.rf.0c33574506d215d487890565d95ba300.jpg",
+      "fuente": "roboflow",
+      "particion_original": "test",
+      "grupo_original": "gray_2015_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "test/images/gray_2630_jpg.rf.9ed3cc834badc55ad94d63c90a972e3e.jpg",
+      "fuente": "roboflow",
+      "particion_original": "test",
+      "grupo_original": "gray_2630_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "test/images/gray_355_jpg.rf.64c8f9d740e0fa505b838082fe646dfa.jpg",
+      "fuente": "roboflow",
+      "particion_original": "test",
+      "grupo_original": "gray_355_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "test/images/green_111_jpg.rf.568bbc399be0964beb162de2af636e97.jpg",
+      "fuente": "roboflow",
+      "particion_original": "test",
+      "grupo_original": "green_111_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "test/images/red_120_jpg.rf.71efb840aabf91ec3fca17effbdc7c98.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "red_120_jpg",
+      "tipo": "automovil_rojo",
+      "recuadros": 1
+    },
+    {
+      "imagen": "test/images/red_133_jpg.rf.bb5640b7bd2737ec33fae8e24f5e1a54.jpg",
+      "fuente": "roboflow",
+      "particion_original": "test",
+      "grupo_original": "red_133_jpg",
+      "tipo": "automovil_rojo",
+      "recuadros": 1
+    },
+    {
+      "imagen": "test/images/red_1640_jpg.rf.90a4c969b13bdf5685622bd390fe2cb8.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "red_1640_jpg",
+      "tipo": "automovil_rojo",
+      "recuadros": 1
+    },
+    {
+      "imagen": "test/images/red_1687_jpg.rf.cb830b0ddce48d663e5076c154dd06cd.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "red_1687_jpg",
+      "tipo": "automovil_rojo",
+      "recuadros": 1
+    },
+    {
+      "imagen": "test/images/red_1742_jpg.rf.0ee36164d1419251798288395fcaca83.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "red_1742_jpg",
+      "tipo": "automovil_rojo",
+      "recuadros": 1
+    },
+    {
+      "imagen": "test/images/red_1771_jpg.rf.ebd7b6aae5139812423b111936f9cb06.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "red_1771_jpg",
+      "tipo": "automovil_rojo",
+      "recuadros": 1
+    },
+    {
+      "imagen": "test/images/white_1017_jpg.rf.fc7093b1ab7356ace4fb87692e00ad72.jpg",
+      "fuente": "roboflow",
+      "particion_original": "test",
+      "grupo_original": "white_1017_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "test/images/white_1085_jpg.rf.a9e12203eb51d2fbd938bb5ed5df010a.jpg",
+      "fuente": "roboflow",
+      "particion_original": "test",
+      "grupo_original": "white_1085_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "test/images/white_1104_jpg.rf.f3e5fa329a75e6a07faf3a395283383e.jpg",
+      "fuente": "roboflow",
+      "particion_original": "test",
+      "grupo_original": "white_1104_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "test/images/white_1186_jpg.rf.3dbe01db81e5ce10ed38d76294c9a7b2.jpg",
+      "fuente": "roboflow",
+      "particion_original": "test",
+      "grupo_original": "white_1186_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "test/images/yellow_153_jpg.rf.55820cadbe82f5cc977659b8cb524ae8.jpg",
+      "fuente": "roboflow",
+      "particion_original": "test",
+      "grupo_original": "yellow_153_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "test/images/yellow_173_jpg.rf.94c5b6b4743b7c8b6be210a47db7833a.jpg",
+      "fuente": "roboflow",
+      "particion_original": "test",
+      "grupo_original": "yellow_173_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/0033ba4892_jpg.rf.36be5d3dc2c38a32ef1f095f3bae8ff0.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "0033ba4892_jpg",
+      "tipo": "vehiculo_fuera_de_clase",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/0044793e70_jpg.rf.0532d33a6854948d7402688ae83b6c12.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "0044793e70_jpg",
+      "tipo": "automovil_rojo",
+      "recuadros": 1
+    },
+    {
+      "imagen": "train/images/0044793e70_jpg.rf.b8b1f0e8101a9c4ce39db5cea071018b.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "0044793e70_jpg",
+      "tipo": "automovil_rojo",
+      "recuadros": 1
+    },
+    {
+      "imagen": "train/images/0044793e70_jpg.rf.d158c77a95bbaec257251ea6745d1dbe.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "0044793e70_jpg",
+      "tipo": "automovil_rojo",
+      "recuadros": 1
+    },
+    {
+      "imagen": "train/images/00becb1397_jpg.rf.002966f3b395c09fef95eb9305a75ae5.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "00becb1397_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/01aca21aab_jpg.rf.3e3e7db88639b9ffed1364005b8564c6.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "01aca21aab_jpg",
+      "tipo": "vehiculo_fuera_de_clase",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/01bcc025c5_jpg.rf.a81a74a7637e6e084860dda583f830f7.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "01bcc025c5_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/01ed6bcfc1_jpg.rf.1e768102ac327463e2c80ac20201ac8b.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "01ed6bcfc1_jpg",
+      "tipo": "vehiculo_fuera_de_clase",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/01f2933f91_jpg.rf.880bf0d2d24186fbf2eece4c28e63dde.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "01f2933f91_jpg",
+      "tipo": "vehiculo_fuera_de_clase",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/01f557e075_jpg.rf.3aac9dc7e850be187be82e898d3d7a4f.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "01f557e075_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/0212b61821_jpg.rf.70ed8b29976752fc928c135e71274f43.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "0212b61821_jpg",
+      "tipo": "vehiculo_fuera_de_clase",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/028cd339fc_jpg.rf.10d7751439dd316573debf5e136d3fff.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "028cd339fc_jpg",
+      "tipo": "automovil_rojo",
+      "recuadros": 1
+    },
+    {
+      "imagen": "train/images/028cd339fc_jpg.rf.37bd8612d7825bfaebc98d979ee00242.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "028cd339fc_jpg",
+      "tipo": "automovil_rojo",
+      "recuadros": 1
+    },
+    {
+      "imagen": "train/images/028cd339fc_jpg.rf.7c1d97f1cfc38a777a8cb3b4121da3a1.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "028cd339fc_jpg",
+      "tipo": "automovil_rojo",
+      "recuadros": 1
+    },
+    {
+      "imagen": "train/images/02a373dbc2_jpg.rf.4b616f0d01bb6ab27e828a4681ffabe6.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "02a373dbc2_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/03d38afc66_jpg.rf.a9e000f512216b3b32452e85948f7857.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "03d38afc66_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/044ed301f3_jpg.rf.2d7c2116b2a74a6d3e9bc29430456e69.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "044ed301f3_jpg",
+      "tipo": "vehiculo_fuera_de_clase",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/046175f079_jpg.rf.2403c768bb88d48cc4c098722bbc1c66.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "046175f079_jpg",
+      "tipo": "vehiculo_fuera_de_clase",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/04b2cbd14a_jpg.rf.33d8e4fafc4be7e2a2045534f51e842c.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "04b2cbd14a_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/04d3b878ff_jpg.rf.2407b0f4de13cc45499f61a61c097a17.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "04d3b878ff_jpg",
+      "tipo": "automovil_rojo",
+      "recuadros": 1
+    },
+    {
+      "imagen": "train/images/04d3b878ff_jpg.rf.9749ed175ece0d3530718585edd78ccd.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "04d3b878ff_jpg",
+      "tipo": "automovil_rojo",
+      "recuadros": 1
+    },
+    {
+      "imagen": "train/images/04d3b878ff_jpg.rf.b2fef8bd93cc2c5a73b58ead4c755318.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "04d3b878ff_jpg",
+      "tipo": "automovil_rojo",
+      "recuadros": 1
+    },
+    {
+      "imagen": "train/images/06be83db04_jpg.rf.0ccfdd07a69ac726e5557f490a2c48ac.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "06be83db04_jpg",
+      "tipo": "automovil_rojo",
+      "recuadros": 1
+    },
+    {
+      "imagen": "train/images/06be83db04_jpg.rf.0e1c7d3641a16b25e2aa3e2e67eb8986.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "06be83db04_jpg",
+      "tipo": "automovil_rojo",
+      "recuadros": 1
+    },
+    {
+      "imagen": "train/images/06be83db04_jpg.rf.b228937b98151b83434a8a4bc67e7de6.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "06be83db04_jpg",
+      "tipo": "automovil_rojo",
+      "recuadros": 1
+    },
+    {
+      "imagen": "train/images/06d90feac6_jpg.rf.9fce0036cc705d945cd75300fbeafaec.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "06d90feac6_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/073bf979ed_jpg.rf.468df7cf48052a20de3a33b5f472c08c.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "073bf979ed_jpg",
+      "tipo": "automovil_rojo",
+      "recuadros": 1
+    },
+    {
+      "imagen": "train/images/073bf979ed_jpg.rf.ba04a6f573a6de70f854007a67d4d168.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "073bf979ed_jpg",
+      "tipo": "automovil_rojo",
+      "recuadros": 1
+    },
+    {
+      "imagen": "train/images/073bf979ed_jpg.rf.ff4f022c0a1aa86176e4434c099e7702.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "073bf979ed_jpg",
+      "tipo": "automovil_rojo",
+      "recuadros": 1
+    },
+    {
+      "imagen": "train/images/0797d93d2d_jpg.rf.699de8742d3b370e60bb41a6112fd98b.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "0797d93d2d_jpg",
+      "tipo": "vehiculo_fuera_de_clase",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/07c85eb69b_jpg.rf.9ef985d56243da8035676893168df98a.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "07c85eb69b_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/07dbd6b444_jpg.rf.d8077e1173f3b79ed50495f41a4ac409.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "07dbd6b444_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/089839a93c_jpg.rf.1fac01c47554f55358a764af78f57f11.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "089839a93c_jpg",
+      "tipo": "vehiculo_fuera_de_clase",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/08c803235b_jpg.rf.4ef5c995faa18ffc1183b4388615bce2.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "08c803235b_jpg",
+      "tipo": "automovil_rojo",
+      "recuadros": 1
+    },
+    {
+      "imagen": "train/images/08c803235b_jpg.rf.9f5958ceabbdfe224dc971b94c659560.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "08c803235b_jpg",
+      "tipo": "automovil_rojo",
+      "recuadros": 1
+    },
+    {
+      "imagen": "train/images/08c803235b_jpg.rf.df43175d440018e3c76ca5c74afa9909.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "08c803235b_jpg",
+      "tipo": "automovil_rojo",
+      "recuadros": 1
+    },
+    {
+      "imagen": "train/images/08f01d15a4_jpg.rf.46d8f1d5d0e1615e6874b2f199bd49c7.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "08f01d15a4_jpg",
+      "tipo": "vehiculo_fuera_de_clase",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/08f2305d3c_jpg.rf.73a98f746baf0e1e94e9328986352780.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "08f2305d3c_jpg",
+      "tipo": "vehiculo_fuera_de_clase",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/09920a51f6_jpg.rf.17e5ae3b91621bf1a8da98f606c2cec2.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "09920a51f6_jpg",
+      "tipo": "automovil_rojo",
+      "recuadros": 1
+    },
+    {
+      "imagen": "train/images/09920a51f6_jpg.rf.64efafcdc493b5303498dc3dd5dd8b9a.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "09920a51f6_jpg",
+      "tipo": "automovil_rojo",
+      "recuadros": 1
+    },
+    {
+      "imagen": "train/images/09920a51f6_jpg.rf.f8e03719af0240362da585c860664ad3.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "09920a51f6_jpg",
+      "tipo": "automovil_rojo",
+      "recuadros": 1
+    },
+    {
+      "imagen": "train/images/09b6c3cb16_jpg.rf.3391d2c6967da9e83f9ee9ac074dde62.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "09b6c3cb16_jpg",
+      "tipo": "vehiculo_fuera_de_clase",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/0a7c86d6bc_jpg.rf.47b98cea16c251a4357bb5dabb25b6cb.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "0a7c86d6bc_jpg",
+      "tipo": "automovil_rojo",
+      "recuadros": 1
+    },
+    {
+      "imagen": "train/images/0a7c86d6bc_jpg.rf.9b080193c8e501bffa9e5e8e793c0f72.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "0a7c86d6bc_jpg",
+      "tipo": "automovil_rojo",
+      "recuadros": 1
+    },
+    {
+      "imagen": "train/images/0a7c86d6bc_jpg.rf.a1b358e35bb37092906e4060ecd11161.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "0a7c86d6bc_jpg",
+      "tipo": "automovil_rojo",
+      "recuadros": 1
+    },
+    {
+      "imagen": "train/images/0ab959c5f9_jpg.rf.401a37e2a73dbeec519e8bb514e8faaf.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "0ab959c5f9_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/0ac5899633_jpg.rf.d85ab6ff727ef0d9d96dd20a819fb427.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "0ac5899633_jpg",
+      "tipo": "vehiculo_fuera_de_clase",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/0b9d8063c5_jpg.rf.54e08705015c2e462a09c44e289d9b0b.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "0b9d8063c5_jpg",
+      "tipo": "vehiculo_fuera_de_clase",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/0ba3143a2c_jpg.rf.bf9c664b6da823ad4fdcd4ad9493ddb3.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "0ba3143a2c_jpg",
+      "tipo": "automovil_rojo",
+      "recuadros": 1
+    },
+    {
+      "imagen": "train/images/0ba3143a2c_jpg.rf.c94263e3b466241eb2bbb05d8a1216d4.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "0ba3143a2c_jpg",
+      "tipo": "automovil_rojo",
+      "recuadros": 1
+    },
+    {
+      "imagen": "train/images/0ba3143a2c_jpg.rf.f2df6be6cee35dc2b8bd98e260e919e3.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "0ba3143a2c_jpg",
+      "tipo": "automovil_rojo",
+      "recuadros": 1
+    },
+    {
+      "imagen": "train/images/0c2071af8b_jpg.rf.27ff0c4a7eb979a04934070d2d61dd6a.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "0c2071af8b_jpg",
+      "tipo": "automovil_rojo",
+      "recuadros": 1
+    },
+    {
+      "imagen": "train/images/0c2071af8b_jpg.rf.74fba3b4fc120bce3cef28b555b1c08a.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "0c2071af8b_jpg",
+      "tipo": "automovil_rojo",
+      "recuadros": 1
+    },
+    {
+      "imagen": "train/images/0c2071af8b_jpg.rf.dcc7efff83c5cd86082e88093e747012.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "0c2071af8b_jpg",
+      "tipo": "automovil_rojo",
+      "recuadros": 1
+    },
+    {
+      "imagen": "train/images/0c49ebdd3e_jpg.rf.7d65811fcb7c1c396d6efbbacbf973a7.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "0c49ebdd3e_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/0c97f9057d_jpg.rf.d04b35b81fd92b86f81a08f71a014663.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "0c97f9057d_jpg",
+      "tipo": "vehiculo_fuera_de_clase",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/0cd40021dd_jpg.rf.3ea27760dee31db684416189bf69c733.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "0cd40021dd_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/0ceec15f1b_jpg.rf.724284c48283f8e517937f78909e6a01.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "0ceec15f1b_jpg",
+      "tipo": "vehiculo_fuera_de_clase",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/0cfb53bcf0_jpg.rf.50bc7a9712118d0dde286818e2797830.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "0cfb53bcf0_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/0d357044c5_jpg.rf.a44434e7e574c3984432b87478483b91.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "0d357044c5_jpg",
+      "tipo": "vehiculo_fuera_de_clase",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/0d54ffef81_jpg.rf.6f605360096975dfe85ba7b44fac92d7.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "0d54ffef81_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/0d58ba222e_jpg.rf.2e2df781d53aeacb93e058ce8711cf86.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "0d58ba222e_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/0d98f6d8b4_jpg.rf.397f018dce5d896b18584ad629fbb340.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "0d98f6d8b4_jpg",
+      "tipo": "vehiculo_fuera_de_clase",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/0e4a335005_jpg.rf.164ea36f0ef2d6610f06bc15b99b784b.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "0e4a335005_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/0e929281f7_jpg.rf.43f49c5d34043331bbe7bfd787877ed7.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "0e929281f7_jpg",
+      "tipo": "automovil_rojo",
+      "recuadros": 1
+    },
+    {
+      "imagen": "train/images/0e929281f7_jpg.rf.44cb30f3a4d102089b36cec7bf7821f7.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "0e929281f7_jpg",
+      "tipo": "automovil_rojo",
+      "recuadros": 1
+    },
+    {
+      "imagen": "train/images/0e929281f7_jpg.rf.cc5c8b539fe36d6a12c936f4bd94ba53.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "0e929281f7_jpg",
+      "tipo": "automovil_rojo",
+      "recuadros": 1
+    },
+    {
+      "imagen": "train/images/0e93f737b8_jpg.rf.ac29a43265edbe54f7f1a5a3f577d3be.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "0e93f737b8_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/0e995c127c_jpg.rf.ce15ea26f66f278891c4f22bcef99089.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "0e995c127c_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/0ea51bc65c_jpg.rf.027fb84ee7fe1109815d08f77183891e.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "0ea51bc65c_jpg",
+      "tipo": "vehiculo_fuera_de_clase",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/0eb2255808_jpg.rf.9138faa502dc1e20db935396db2db373.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "0eb2255808_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/0eb925ff0e_jpg.rf.dea5a86e39ebef90c6940c6e460c17a7.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "0eb925ff0e_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/0ebc1c7f65_jpg.rf.86109734510675693540bb63c7826279.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "0ebc1c7f65_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/0ec5e0cba8_jpg.rf.6050e11bbe5331c2e463fa74a6241a0a.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "0ec5e0cba8_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/0f0317b2d9_jpg.rf.20d4841a3f2dc56c5a44d9d2d823b38b.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "0f0317b2d9_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/0f658f80e8_jpg.rf.474bb4071e345363fc2e2bf7569daf30.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "0f658f80e8_jpg",
+      "tipo": "automovil_rojo",
+      "recuadros": 1
+    },
+    {
+      "imagen": "train/images/0f658f80e8_jpg.rf.dc85041d3535d39e246f7d5026e36fac.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "0f658f80e8_jpg",
+      "tipo": "automovil_rojo",
+      "recuadros": 1
+    },
+    {
+      "imagen": "train/images/0f658f80e8_jpg.rf.ed39d44d55abe58dbda65286385a4506.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "0f658f80e8_jpg",
+      "tipo": "automovil_rojo",
+      "recuadros": 1
+    },
+    {
+      "imagen": "train/images/0f659d6968_jpg.rf.547c2342a549e7c961f3b7e734d787b7.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "0f659d6968_jpg",
+      "tipo": "automovil_rojo",
+      "recuadros": 1
+    },
+    {
+      "imagen": "train/images/0f659d6968_jpg.rf.81e2377a78d4982260bbd401bb2f1558.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "0f659d6968_jpg",
+      "tipo": "automovil_rojo",
+      "recuadros": 1
+    },
+    {
+      "imagen": "train/images/0f659d6968_jpg.rf.b4f0192133124b4b8dc5c213e5eccb13.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "0f659d6968_jpg",
+      "tipo": "automovil_rojo",
+      "recuadros": 1
+    },
+    {
+      "imagen": "train/images/0fa3510941_jpg.rf.a3ea80bf0f4d92300be4d07c5a0b4944.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "0fa3510941_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/0fbef7e38e_jpg.rf.207d48a746b3dd977a5106c9e06e33ea.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "0fbef7e38e_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/103a0bd2c8_jpg.rf.6a6760296041517718d523cd87286ce1.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "103a0bd2c8_jpg",
+      "tipo": "automovil_rojo",
+      "recuadros": 1
+    },
+    {
+      "imagen": "train/images/103a0bd2c8_jpg.rf.7ccdea69204d14ef9a97669e849e1bee.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "103a0bd2c8_jpg",
+      "tipo": "automovil_rojo",
+      "recuadros": 1
+    },
+    {
+      "imagen": "train/images/103a0bd2c8_jpg.rf.a2efedf4d0f6a80a6b3ec82900067764.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "103a0bd2c8_jpg",
+      "tipo": "automovil_rojo",
+      "recuadros": 1
+    },
+    {
+      "imagen": "train/images/106eb12214_jpg.rf.5b81453e059feb64b901f7ff7e87182c.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "106eb12214_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/1385d23c97_jpg.rf.12f3e876943220c6369acf2d76f22172.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "1385d23c97_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/14ea2a4160_jpg.rf.4aca3e2bcd364a90f93153bf133eb06e.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "14ea2a4160_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/16c1ba5b21_jpg.rf.2339f04f12cde0f67db923ba7f25d404.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "16c1ba5b21_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/17bb678b33_jpg.rf.0f89214892abc445e41cb9e0a4d0ca73.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "17bb678b33_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/18ada56e81_jpg.rf.a932042c10206e102f10f1fe2f382962.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "18ada56e81_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/1a22f632ae_jpg.rf.5ee373405232b162048c8efb06df4fe4.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "1a22f632ae_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/1a77aeaa94_jpg.rf.3736ff7e99146afbea696f84f98cae68.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "1a77aeaa94_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/1acbce6f1d_jpg.rf.4599f8061b7baf03880b3f8315ec531b.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "1acbce6f1d_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/1b0037df7c_jpg.rf.67a36a609ed22ba8b4ed6a1d89e4f7cd.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "1b0037df7c_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/1b345afc5e_jpg.rf.c8801d226c03f76b64e72128e82fb781.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "1b345afc5e_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/1b458449a1_jpg.rf.86e5d8a98cdcf297d30e8cfceebca336.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "1b458449a1_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/1c4d903999_jpg.rf.6cd991b1600ba56a91a58499d189588f.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "1c4d903999_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/1d43e7b7f9_jpg.rf.028a9aeeefed0cbd04c18198f5322a36.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "1d43e7b7f9_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/1d8c129a5d_jpg.rf.a7ecf877ea96da5022bfca3ead8854a5.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "1d8c129a5d_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/1e8b1fa639_jpg.rf.4552ab668ea82f142193aa5b42d5816d.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "1e8b1fa639_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/1f2ec4c534_jpg.rf.fd260a8090b24a7b0aefb0a9c5051eef.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "1f2ec4c534_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/1f2fa08321_jpg.rf.1e207df20da7a8935f96d2be7dee2a0b.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "1f2fa08321_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/20b3e9b9e4_jpg.rf.0f5dabdee184e9437e031ae1be5f5aa7.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "20b3e9b9e4_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/2142d6a421_jpg.rf.751072025082fc627b68766c86d83b9c.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "2142d6a421_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/27c53b572c_jpg.rf.54ece1c6707deedfe4487ef45e47364d.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "27c53b572c_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/29bd61b635_jpg.rf.5162c3e3aaeca54ea95191a4ff14dc73.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "29bd61b635_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/2a66eb96be_jpg.rf.4f8b1bae3bec431322f83d452eaac38d.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "2a66eb96be_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/2b1753533b_jpg.rf.3a517223109f6262503fdc9193907a3e.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "2b1753533b_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/2c3cfd1a0f_jpg.rf.a38b208ba691910a30462e94c697661e.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "2c3cfd1a0f_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/31745746a1_jpg.rf.5566c182e5594d8a1b0856270c36ca4e.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "31745746a1_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/32ef430200_jpg.rf.064bb0ffedc9f1006e74b6c677bba2ef.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "32ef430200_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/3b6005d101_jpg.rf.412702dba3f27a294c25672a17a63a74.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "3b6005d101_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/3fda72a3be_jpg.rf.1b41d4d2ba426e218832055763870cd8.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "3fda72a3be_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/420de74208_jpg.rf.ad17a58fce2dc85add63eb7659a5f90f.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "420de74208_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/47d4fdb383_jpg.rf.3c7cf47bfe2f77c1f70e021720ad5043.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "47d4fdb383_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/5e9c57e3f7_jpg.rf.3fcad0327676097d23364082ccd894f3.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "5e9c57e3f7_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/653abbd131_jpg.rf.2f46d2ed50a90ccc1c9b3f92c8c48264.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "653abbd131_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/69c1ffbd9b_jpg.rf.6da6cb53121ff3ffe44a991ada6813da.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "69c1ffbd9b_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/6b80577649_jpg.rf.987847d31b1a5a9a33d6bae0387b7b6a.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "6b80577649_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/6f858994a2_jpg.rf.66c6b8936fbfdd7d9c100c8d787def4d.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "6f858994a2_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/722beb7518_jpg.rf.1ec42ddcb283b2c2fa1871eb739b4acd.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "722beb7518_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/7b8aecf4c9_jpg.rf.ca87080c85ecceb13745fb786381cf94.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "7b8aecf4c9_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/7d27bc2da6_jpg.rf.44e4e8f768ea3ff19485d8dba06d3690.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "7d27bc2da6_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/8d5b591c6c_jpg.rf.096d43225bf91510de67029332149146.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "8d5b591c6c_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/9175a311ae_jpg.rf.01c9b1b216e03584954bc01c3c112ab3.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "9175a311ae_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/963b29c7b7_jpg.rf.8747cc213a266381744fb69b977bf7d5.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "963b29c7b7_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/96a8221fcf_jpg.rf.5ef2070f220eb0a398437e27387188f4.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "96a8221fcf_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/ab80aa0fef_jpg.rf.2eb06ff65985721e297c9bd8a5c57966.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "ab80aa0fef_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/black_1018_jpg.rf.dca07a827dad7002b1524989e58f642b.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "black_1018_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/black_1034_jpg.rf.3c7b8f7a75a94f469b9779505a60fa88.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "black_1034_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/black_103_jpg.rf.fe48fefc8772f12779d1467c86d5e687.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "black_103_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/black_1043_jpg.rf.ff2844f57d134cc7b1b150eb2772a073.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "black_1043_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/black_1048_jpg.rf.0a9a45f9480bec9b761585a02ae17339.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "black_1048_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/black_1_jpg.rf.29af043e8974122eb7b4cc68c163cd8a.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "black_1_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/blue_1001_jpg.rf.8870e11ba91414adb6c871f4e0dff457.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "blue_1001_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/blue_1070_jpg.rf.b007d4e7c1f53a0a23abf991898e0b64.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "blue_1070_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/c5e36f6a4f_jpg.rf.45998b5f905c831a91ad89749def535a.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "c5e36f6a4f_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/e6213f6cdb_jpg.rf.84b0a566f85e955298209603ba239fe3.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "e6213f6cdb_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/f65a631f2e_jpg.rf.dd7939577c98d63dc9fabef24668e76d.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "f65a631f2e_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/gray_1148_jpg.rf.d85914ab1cf6a08bb895df8f278fc460.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "gray_1148_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/gray_1201_jpg.rf.07ae2e17dc6d1e7c0149f8d097597ed8.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "gray_1201_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/gray_1594_jpg.rf.038a2c560f3060c07c458e2fb51e6cfb.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "gray_1594_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/gray_1720_jpg.rf.7d5e3ec304e9e0cdc0e77bd4945a4302.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "gray_1720_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/gray_1730_jpg.rf.7280373476424946c2ece51ba4d37076.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "gray_1730_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/gray_1_jpg.rf.caedc8c63ab05e6aeefa01d87ce2a518.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "gray_1_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/gray_2251_jpg.rf.21abf7584cb813edcf90ed7dab868036.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "gray_2251_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/gray_2353_jpg.rf.29e27326ddf1d4e4ad7da672cac80f06.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "gray_2353_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/gray_2400_jpg.rf.ea0b07d57c4e0a65b32bfa949b8ed4c1.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "gray_2400_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/gray_2479_jpg.rf.08e450dcd36b24f953a6731ce78d2a88.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "gray_2479_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/gray_2690_jpg.rf.78f8d88418f944b4165fbb3fdf7fc17c.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "gray_2690_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/gray_2790_jpg.rf.3e0688cecb77dd53f1418376866f4943.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "gray_2790_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/gray_2866_jpg.rf.c204def1faca5bf65419b0f1a4c30abb.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "gray_2866_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/gray_2960_jpg.rf.d19b77f569fa091dc2aa792ff4bdae98.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "gray_2960_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/gray_740_jpg.rf.070e0c2017a9cecd51087d15038f01cb.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "gray_740_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/green_303_jpg.rf.95203dff7be3ae39c8397a32a187a900.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "green_303_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/green_304_jpg.rf.84ee2f2e0c0905e23fa646f7bb0890ec.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "green_304_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/green_406_jpg.rf.092ebcb1c24a3f729e88d45d5ca173d5.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "green_406_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/red_111_jpg.rf.96b44c1cc87dae3a4b6f2cbe21aae8cd.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "red_111_jpg",
+      "tipo": "vehiculo_fuera_de_clase",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/red_117_jpg.rf.01c442b7942f40af620b0c5b8fa91348.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "red_117_jpg",
+      "tipo": "automovil_rojo",
+      "recuadros": 1
+    },
+    {
+      "imagen": "train/images/red_117_jpg.rf.22f39c542c17a223508acb1c59ea8064.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "red_117_jpg",
+      "tipo": "automovil_rojo",
+      "recuadros": 1
+    },
+    {
+      "imagen": "train/images/red_117_jpg.rf.cbde54d95d227402c8fcf03cfd83ab82.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "red_117_jpg",
+      "tipo": "automovil_rojo",
+      "recuadros": 1
+    },
+    {
+      "imagen": "train/images/red_122_jpg.rf.3780b9eab58aea901850924ab14a67e9.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "red_122_jpg",
+      "tipo": "automovil_rojo",
+      "recuadros": 1
+    },
+    {
+      "imagen": "train/images/red_122_jpg.rf.8f65eb1b8ba450cd00db4a84d1ad5335.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "red_122_jpg",
+      "tipo": "automovil_rojo",
+      "recuadros": 1
+    },
+    {
+      "imagen": "train/images/red_122_jpg.rf.db9d73092177294c8ca7d1b7aedf73ee.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "red_122_jpg",
+      "tipo": "automovil_rojo",
+      "recuadros": 1
+    },
+    {
+      "imagen": "train/images/red_138_jpg.rf.7aa7e11cdcc0b358419b41f5b2839b32.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "red_138_jpg",
+      "tipo": "vehiculo_fuera_de_clase",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/red_146_jpg.rf.241c852d1d306a7dda8af7e7cc578e44.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "red_146_jpg",
+      "tipo": "automovil_rojo",
+      "recuadros": 1
+    },
+    {
+      "imagen": "train/images/red_146_jpg.rf.e21d74fab79358f8cba06630d7878e33.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "red_146_jpg",
+      "tipo": "automovil_rojo",
+      "recuadros": 1
+    },
+    {
+      "imagen": "train/images/red_146_jpg.rf.fdc4b6771b7265783166ea893a6a7dff.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "red_146_jpg",
+      "tipo": "automovil_rojo",
+      "recuadros": 1
+    },
+    {
+      "imagen": "train/images/red_160_jpg.rf.2d10703ce7636cbf04b6b2b79d0681ae.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "red_160_jpg",
+      "tipo": "automovil_rojo",
+      "recuadros": 1
+    },
+    {
+      "imagen": "train/images/red_160_jpg.rf.6c4e17946b598800269fb3c41dd7fde9.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "red_160_jpg",
+      "tipo": "automovil_rojo",
+      "recuadros": 1
+    },
+    {
+      "imagen": "train/images/red_160_jpg.rf.78df3839ece31973f465caae33eda517.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "red_160_jpg",
+      "tipo": "automovil_rojo",
+      "recuadros": 1
+    },
+    {
+      "imagen": "train/images/red_1641_jpg.rf.053c69909cc06075fe488e2acaf71e54.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "red_1641_jpg",
+      "tipo": "automovil_rojo",
+      "recuadros": 1
+    },
+    {
+      "imagen": "train/images/red_1641_jpg.rf.b35192e7200d78631caf11be04dc5c86.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "red_1641_jpg",
+      "tipo": "automovil_rojo",
+      "recuadros": 1
+    },
+    {
+      "imagen": "train/images/red_1641_jpg.rf.b8c1b5e6bd7c15a07dac44a618e24c5d.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "red_1641_jpg",
+      "tipo": "automovil_rojo",
+      "recuadros": 1
+    },
+    {
+      "imagen": "train/images/red_1672_jpg.rf.0a24d9f90792e11e2c198a152b04cfef.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "red_1672_jpg",
+      "tipo": "automovil_rojo",
+      "recuadros": 1
+    },
+    {
+      "imagen": "train/images/red_1672_jpg.rf.1b5733de8b7c5b5651bb2b7fb908a476.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "red_1672_jpg",
+      "tipo": "automovil_rojo",
+      "recuadros": 1
+    },
+    {
+      "imagen": "train/images/red_1672_jpg.rf.774800b9dd4c52565e895a32c05e1224.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "red_1672_jpg",
+      "tipo": "automovil_rojo",
+      "recuadros": 1
+    },
+    {
+      "imagen": "train/images/red_1688_jpg.rf.442f2de8c21fe323bbe3112c580c820e.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "red_1688_jpg",
+      "tipo": "automovil_rojo",
+      "recuadros": 1
+    },
+    {
+      "imagen": "train/images/red_1688_jpg.rf.5b92132c077e6e2e2f60e9664c044e7e.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "red_1688_jpg",
+      "tipo": "automovil_rojo",
+      "recuadros": 1
+    },
+    {
+      "imagen": "train/images/red_1688_jpg.rf.61ebddf49d3c128dd5866f5e117fb708.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "red_1688_jpg",
+      "tipo": "automovil_rojo",
+      "recuadros": 1
+    },
+    {
+      "imagen": "train/images/red_1691_jpg.rf.11a2e271a6d670e58cd4338485382e4f.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "red_1691_jpg",
+      "tipo": "vehiculo_fuera_de_clase",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/red_1721_jpg.rf.4d32082233d43f92921931f17be30cd2.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "red_1721_jpg",
+      "tipo": "automovil_rojo",
+      "recuadros": 1
+    },
+    {
+      "imagen": "train/images/red_1721_jpg.rf.7d13e68a85e0471905fbde076e186379.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "red_1721_jpg",
+      "tipo": "automovil_rojo",
+      "recuadros": 1
+    },
+    {
+      "imagen": "train/images/red_1721_jpg.rf.905c63be8e8cb85d41641df22a85b5c0.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "red_1721_jpg",
+      "tipo": "automovil_rojo",
+      "recuadros": 1
+    },
+    {
+      "imagen": "train/images/red_1733_jpg.rf.dc34799c05d8c67cb00c0ba37ab73fe3.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "red_1733_jpg",
+      "tipo": "automovil_rojo",
+      "recuadros": 1
+    },
+    {
+      "imagen": "train/images/red_1733_jpg.rf.e28534746db51088da721e06593bcec3.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "red_1733_jpg",
+      "tipo": "automovil_rojo",
+      "recuadros": 1
+    },
+    {
+      "imagen": "train/images/red_1733_jpg.rf.e665c549c47cb32acb0d61321dbd0f09.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "red_1733_jpg",
+      "tipo": "automovil_rojo",
+      "recuadros": 1
+    },
+    {
+      "imagen": "train/images/red_1738_jpg.rf.7881cc59ab979f8914facd2ea7c99940.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "red_1738_jpg",
+      "tipo": "automovil_rojo",
+      "recuadros": 1
+    },
+    {
+      "imagen": "train/images/red_1738_jpg.rf.bd7a3fdeaabd2074388790ce7ffd5758.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "red_1738_jpg",
+      "tipo": "automovil_rojo",
+      "recuadros": 1
+    },
+    {
+      "imagen": "train/images/red_1738_jpg.rf.ccfd4ee1bb34a7f91b38958bdbb1dad1.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "red_1738_jpg",
+      "tipo": "automovil_rojo",
+      "recuadros": 1
+    },
+    {
+      "imagen": "train/images/red_1741_jpg.rf.201e750ca75947fad9b1090c0010f843.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "red_1741_jpg",
+      "tipo": "automovil_rojo",
+      "recuadros": 1
+    },
+    {
+      "imagen": "train/images/red_1741_jpg.rf.8aa143aba497f2d5721bfec4dbaf56e5.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "red_1741_jpg",
+      "tipo": "automovil_rojo",
+      "recuadros": 1
+    },
+    {
+      "imagen": "train/images/red_1741_jpg.rf.cca5a743b93175a6cd1fb9cd2f0ed10b.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "red_1741_jpg",
+      "tipo": "automovil_rojo",
+      "recuadros": 1
+    },
+    {
+      "imagen": "train/images/red_1760_jpg.rf.0c3cf646f693417bcb85b4cc19b992f9.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "red_1760_jpg",
+      "tipo": "automovil_rojo",
+      "recuadros": 1
+    },
+    {
+      "imagen": "train/images/red_1760_jpg.rf.546dd4ebb64e5032284202244b5e07f7.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "red_1760_jpg",
+      "tipo": "automovil_rojo",
+      "recuadros": 1
+    },
+    {
+      "imagen": "train/images/red_1760_jpg.rf.80a87385e5a72f00cf8846db1889a01c.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "red_1760_jpg",
+      "tipo": "automovil_rojo",
+      "recuadros": 1
+    },
+    {
+      "imagen": "train/images/red_1800_jpg.rf.35fceb0a9676148bf627f20cc05176e8.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "red_1800_jpg",
+      "tipo": "automovil_rojo",
+      "recuadros": 1
+    },
+    {
+      "imagen": "train/images/red_1800_jpg.rf.37003eadf00f4cfbd98b4f02c8c42355.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "red_1800_jpg",
+      "tipo": "automovil_rojo",
+      "recuadros": 1
+    },
+    {
+      "imagen": "train/images/red_1800_jpg.rf.b2ff89d1f87b0310de3bf25fb3190c0f.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "red_1800_jpg",
+      "tipo": "automovil_rojo",
+      "recuadros": 1
+    },
+    {
+      "imagen": "train/images/red_1818_jpg.rf.950e592e1ffbb8aaea224cdbbb8d5a9b.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "red_1818_jpg",
+      "tipo": "vehiculo_fuera_de_clase",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/red_1832_jpg.rf.b6b46198c5ebe395713831879ac31b74.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "red_1832_jpg",
+      "tipo": "vehiculo_fuera_de_clase",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/red_1836_jpg.rf.81d3a063570c476dfa9392026ffd5eb1.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "red_1836_jpg",
+      "tipo": "automovil_rojo",
+      "recuadros": 1
+    },
+    {
+      "imagen": "train/images/red_1836_jpg.rf.cb54c57619abaecf929788331f56c13f.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "red_1836_jpg",
+      "tipo": "automovil_rojo",
+      "recuadros": 1
+    },
+    {
+      "imagen": "train/images/red_1836_jpg.rf.ddc68fdb3af3515a4a50699984f8d669.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "red_1836_jpg",
+      "tipo": "automovil_rojo",
+      "recuadros": 1
+    },
+    {
+      "imagen": "train/images/red_1853_jpg.rf.c2356fd0a9ea26399d42bc2ca45f1c24.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "red_1853_jpg",
+      "tipo": "vehiculo_fuera_de_clase",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/red_1854_jpg.rf.5b0535e1162e14a156a130cda7dcf07a.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "red_1854_jpg",
+      "tipo": "automovil_rojo",
+      "recuadros": 1
+    },
+    {
+      "imagen": "train/images/red_1854_jpg.rf.8c1e24f21b3df78af241e278d0e21cb3.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "red_1854_jpg",
+      "tipo": "automovil_rojo",
+      "recuadros": 1
+    },
+    {
+      "imagen": "train/images/red_1854_jpg.rf.d803bb1b26f42009ad0254d0abe79689.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "red_1854_jpg",
+      "tipo": "automovil_rojo",
+      "recuadros": 1
+    },
+    {
+      "imagen": "train/images/red_18_jpg.rf.75837838b0a2fd0d0756172304ede0ba.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "red_18_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/white_101_jpg.rf.bbd5194d1573dbb60b39ad71a9a912f0.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "white_101_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/white_1028_jpg.rf.cd51856be489291fe86b2ce1d0918324.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "white_1028_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/white_1035_jpg.rf.4af8cf5bbbf03560d755802990688b92.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "white_1035_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/white_1037_jpg.rf.539839f53d71dc994a0b57bba2abeb04.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "white_1037_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/white_1041_jpg.rf.cd0f9abef4ae044d77b6c46a478a566d.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "white_1041_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/white_1094_jpg.rf.929febdcf3e17580b8cfc18c72e205ed.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "white_1094_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/white_1123_jpg.rf.34ba12204725f4776961910481bb62dc.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "white_1123_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/white_112_jpg.rf.1f10569bc39b59df28d7161054022083.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "white_112_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/white_1133_jpg.rf.4fa1657833e950076d6f8b6b81b4ff77.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "white_1133_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/white_1181_jpg.rf.0f419fe98c9548f4f27787da603b224c.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "white_1181_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/white_1192_jpg.rf.4f6e2110c7b12dedc718c515e35d6ec3.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "white_1192_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/yellow_0_jpg.rf.78850686805ae176e635bbbf3c6786ee.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "yellow_0_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/yellow_115_jpg.rf.16472db91792dd2356abb2ef4ed86587.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "yellow_115_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/yellow_119_jpg.rf.7fc27fbf8a5602d1f2b52c39623e8170.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "yellow_119_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/yellow_135_jpg.rf.f9f7bd2bd6ae0303b368ce655464b757.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "yellow_135_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/yellow_183_jpg.rf.326ec992b462530eb170db5f002cbbcd.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "yellow_183_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/yellow_205_jpg.rf.c530c9243c1498946bcdb38de0154b6f.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "yellow_205_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/yellow_214_jpg.rf.ffb15ac248e554c5a8100faf41d18bf2.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "yellow_214_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/yellow_228_jpg.rf.0a4385db4617eebce74c908652823324.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "yellow_228_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "train/images/yellow_232_jpg.rf.db1c71153e9973cb21fe9655aef01ad3.jpg",
+      "fuente": "roboflow",
+      "particion_original": "train",
+      "grupo_original": "yellow_232_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "valid/images/0009a2f7b0_jpg.rf.550ea1cb06a26a33f7dfbd52a4c6a02d.jpg",
+      "fuente": "roboflow",
+      "particion_original": "valid",
+      "grupo_original": "0009a2f7b0_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "valid/images/0098fde193_jpg.rf.f1235a9f76979c65fa20beb71f2b5909.jpg",
+      "fuente": "roboflow",
+      "particion_original": "valid",
+      "grupo_original": "0098fde193_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "valid/images/00a8845754_jpg.rf.18b5e2a5d48908586039030e538be3b0.jpg",
+      "fuente": "roboflow",
+      "particion_original": "valid",
+      "grupo_original": "00a8845754_jpg",
+      "tipo": "vehiculo_fuera_de_clase",
+      "recuadros": 0
+    },
+    {
+      "imagen": "valid/images/0174bfb8dd_jpg.rf.bf5f3c86c244cefa2411f97378310f2a.jpg",
+      "fuente": "roboflow",
+      "particion_original": "valid",
+      "grupo_original": "0174bfb8dd_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "valid/images/02bf1fa8dd_jpg.rf.e24db4f487a956cff62f5eab52777dc3.jpg",
+      "fuente": "roboflow",
+      "particion_original": "valid",
+      "grupo_original": "02bf1fa8dd_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "valid/images/04d5efb551_jpg.rf.9fd6f645da010ae3083c60e47e359fa6.jpg",
+      "fuente": "roboflow",
+      "particion_original": "valid",
+      "grupo_original": "04d5efb551_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "valid/images/05b3f057ec_jpg.rf.4f3d6fd0ec2c91a3ea5888afc134e4a1.jpg",
+      "fuente": "roboflow",
+      "particion_original": "valid",
+      "grupo_original": "05b3f057ec_jpg",
+      "tipo": "automovil_rojo",
+      "recuadros": 1
+    },
+    {
+      "imagen": "valid/images/05beec100f_jpg.rf.4df67c37e76230232de9288710793099.jpg",
+      "fuente": "roboflow",
+      "particion_original": "valid",
+      "grupo_original": "05beec100f_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "valid/images/07bb0fe4f6_jpg.rf.8eb63416a0bf69f4bb9d96ea86afaa1c.jpg",
+      "fuente": "roboflow",
+      "particion_original": "valid",
+      "grupo_original": "07bb0fe4f6_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "valid/images/08c22b9fed_jpg.rf.9505ad89223b525ca31684c230a39746.jpg",
+      "fuente": "roboflow",
+      "particion_original": "valid",
+      "grupo_original": "08c22b9fed_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "valid/images/095bfe97cb_jpg.rf.a51f0d896429604c89b984967b258c59.jpg",
+      "fuente": "roboflow",
+      "particion_original": "valid",
+      "grupo_original": "095bfe97cb_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "valid/images/0ae898eeac_jpg.rf.a30bfc2acd66d2cd5bbebc93a9eb1b17.jpg",
+      "fuente": "roboflow",
+      "particion_original": "valid",
+      "grupo_original": "0ae898eeac_jpg",
+      "tipo": "vehiculo_fuera_de_clase",
+      "recuadros": 0
+    },
+    {
+      "imagen": "valid/images/0e0c28aa1d_jpg.rf.b36411e83762bf6dbe7e55cb1efd5455.jpg",
+      "fuente": "roboflow",
+      "particion_original": "valid",
+      "grupo_original": "0e0c28aa1d_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "valid/images/0ec33c8cfd_jpg.rf.fb9686771fa06da8dfabf549104a4366.jpg",
+      "fuente": "roboflow",
+      "particion_original": "valid",
+      "grupo_original": "0ec33c8cfd_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "valid/images/0edc87db56_jpg.rf.f0af91ab042b85f24dd4eddf82910409.jpg",
+      "fuente": "roboflow",
+      "particion_original": "valid",
+      "grupo_original": "0edc87db56_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "valid/images/0f19b6c70b_jpg.rf.ccc7a66ada6c71350e2c4231799d4146.jpg",
+      "fuente": "roboflow",
+      "particion_original": "valid",
+      "grupo_original": "0f19b6c70b_jpg",
+      "tipo": "vehiculo_fuera_de_clase",
+      "recuadros": 0
+    },
+    {
+      "imagen": "valid/images/0f2c47a824_jpg.rf.e9eec626693eeea89e8f6f359bdba26e.jpg",
+      "fuente": "roboflow",
+      "particion_original": "valid",
+      "grupo_original": "0f2c47a824_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "valid/images/0fe2f148d1_jpg.rf.d670dab8a94f5a7dfa1b786ede044a36.jpg",
+      "fuente": "roboflow",
+      "particion_original": "valid",
+      "grupo_original": "0fe2f148d1_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "valid/images/13d8fbb189_jpg.rf.8611b6c2e30d702223aeb847ec59d96d.jpg",
+      "fuente": "roboflow",
+      "particion_original": "valid",
+      "grupo_original": "13d8fbb189_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "valid/images/1a760f36f2_jpg.rf.be6d91c9843bb002ba591a7d6dfb96f0.jpg",
+      "fuente": "roboflow",
+      "particion_original": "valid",
+      "grupo_original": "1a760f36f2_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "valid/images/1a7f039cde_jpg.rf.cd00773bfd3674acf8173e04efc38975.jpg",
+      "fuente": "roboflow",
+      "particion_original": "valid",
+      "grupo_original": "1a7f039cde_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "valid/images/1abe342a8b_jpg.rf.ff1b185d40fd542f633eea1b537504e2.jpg",
+      "fuente": "roboflow",
+      "particion_original": "valid",
+      "grupo_original": "1abe342a8b_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "valid/images/1b9428eced_jpg.rf.72c8a3f4dbf822cfd0509917563eeb9c.jpg",
+      "fuente": "roboflow",
+      "particion_original": "valid",
+      "grupo_original": "1b9428eced_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "valid/images/223cc94883_jpg.rf.6928b251153f0cc87b17037a9af5e23d.jpg",
+      "fuente": "roboflow",
+      "particion_original": "valid",
+      "grupo_original": "223cc94883_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "valid/images/2a8648695f_jpg.rf.000c0c482218d7edbb6642643109c59b.jpg",
+      "fuente": "roboflow",
+      "particion_original": "valid",
+      "grupo_original": "2a8648695f_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "valid/images/2aaddc97bb_jpg.rf.a9c406706151a831cedd59e053428e6f.jpg",
+      "fuente": "roboflow",
+      "particion_original": "valid",
+      "grupo_original": "2aaddc97bb_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "valid/images/2bb849adbc_jpg.rf.22659bd646f5481614ff2acb2b33cc80.jpg",
+      "fuente": "roboflow",
+      "particion_original": "valid",
+      "grupo_original": "2bb849adbc_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "valid/images/2c74f2cea1_jpg.rf.600f1efe5e5c241e5360c96182492eb4.jpg",
+      "fuente": "roboflow",
+      "particion_original": "valid",
+      "grupo_original": "2c74f2cea1_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "valid/images/2e678b74cd_jpg.rf.5a8f06c26dd20cf41f94b3a45c2b553b.jpg",
+      "fuente": "roboflow",
+      "particion_original": "valid",
+      "grupo_original": "2e678b74cd_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "valid/images/2f046ffd38-Copy_jpg.rf.3638b7174d15e3e0760536b04c1a02ac.jpg",
+      "fuente": "roboflow",
+      "particion_original": "valid",
+      "grupo_original": "2f046ffd38-Copy_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "valid/images/34c1a633ea_jpg.rf.8b943ca3c272a97d24a009c2a61e69f1.jpg",
+      "fuente": "roboflow",
+      "particion_original": "valid",
+      "grupo_original": "34c1a633ea_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "valid/images/3b8ce4503b_jpg.rf.de2236b1ce144e97eb887da71897eafd.jpg",
+      "fuente": "roboflow",
+      "particion_original": "valid",
+      "grupo_original": "3b8ce4503b_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "valid/images/522cadf024_jpg.rf.2bfb82b3195c4796365ed819eb9e59e0.jpg",
+      "fuente": "roboflow",
+      "particion_original": "valid",
+      "grupo_original": "522cadf024_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "valid/images/5e1b1cafda_jpg.rf.c9fd524fc072b38c118adbe68941996f.jpg",
+      "fuente": "roboflow",
+      "particion_original": "valid",
+      "grupo_original": "5e1b1cafda_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "valid/images/6f61853f84_jpg.rf.1112ea03aa7e5a3d8b93b5ece9bb7c36.jpg",
+      "fuente": "roboflow",
+      "particion_original": "valid",
+      "grupo_original": "6f61853f84_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "valid/images/9b1c7b527d_jpg.rf.bde010544b28e04485f05b820d5ed8f0.jpg",
+      "fuente": "roboflow",
+      "particion_original": "valid",
+      "grupo_original": "9b1c7b527d_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "valid/images/9f1a65f418_jpg.rf.460cbf4bdcdb113013b76589c524e425.jpg",
+      "fuente": "roboflow",
+      "particion_original": "valid",
+      "grupo_original": "9f1a65f418_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "valid/images/a0b28c8aed_jpg.rf.f9e01ea9d93e7fe5c16147681f549747.jpg",
+      "fuente": "roboflow",
+      "particion_original": "valid",
+      "grupo_original": "a0b28c8aed_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "valid/images/b14cf89c0c_jpg.rf.9853cb40be0818167d4e9a52d4115cfe.jpg",
+      "fuente": "roboflow",
+      "particion_original": "valid",
+      "grupo_original": "b14cf89c0c_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "valid/images/black_0_jpg.rf.5f7974de6cd82975a221dc556af0f655.jpg",
+      "fuente": "roboflow",
+      "particion_original": "valid",
+      "grupo_original": "black_0_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "valid/images/black_1005_jpg.rf.47a4ad8da05341cc53a88ea90ed331de.jpg",
+      "fuente": "roboflow",
+      "particion_original": "valid",
+      "grupo_original": "black_1005_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "valid/images/black_1019_jpg.rf.f6314471062e604c7d72f2d1c2250f5c.jpg",
+      "fuente": "roboflow",
+      "particion_original": "valid",
+      "grupo_original": "black_1019_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "valid/images/blue_1058_jpg.rf.22c98dfca10e0ca7df69d92750982969.jpg",
+      "fuente": "roboflow",
+      "particion_original": "valid",
+      "grupo_original": "blue_1058_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "valid/images/blue_1077_jpg.rf.f4686eb801e3fca692377db263cf5a5a.jpg",
+      "fuente": "roboflow",
+      "particion_original": "valid",
+      "grupo_original": "blue_1077_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "valid/images/ee9a0fc683_jpg.rf.3784f827d7e3dc8aa2a73693e03ed195.jpg",
+      "fuente": "roboflow",
+      "particion_original": "valid",
+      "grupo_original": "ee9a0fc683_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "valid/images/gray_1300_jpg.rf.216f53f07dadb46254783089254b9223.jpg",
+      "fuente": "roboflow",
+      "particion_original": "valid",
+      "grupo_original": "gray_1300_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "valid/images/gray_1326_jpg.rf.cf02561c4b24e66e6cf406a1e7ee108f.jpg",
+      "fuente": "roboflow",
+      "particion_original": "valid",
+      "grupo_original": "gray_1326_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "valid/images/gray_1988_jpg.rf.6570b6e13d2332d609525be285788ee0.jpg",
+      "fuente": "roboflow",
+      "particion_original": "valid",
+      "grupo_original": "gray_1988_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "valid/images/gray_2046_jpg.rf.00ee19099a6e33c53b4d40d04509d752.jpg",
+      "fuente": "roboflow",
+      "particion_original": "valid",
+      "grupo_original": "gray_2046_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "valid/images/gray_2549_jpg.rf.253d4ad9db6693615a6cdc1a1b667461.jpg",
+      "fuente": "roboflow",
+      "particion_original": "valid",
+      "grupo_original": "gray_2549_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "valid/images/gray_2827_jpg.rf.59aff14ba3cd36523ff983d6d231ee33.jpg",
+      "fuente": "roboflow",
+      "particion_original": "valid",
+      "grupo_original": "gray_2827_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "valid/images/green_36_jpg.rf.87d0dd005bc870dea355292290849e18.jpg",
+      "fuente": "roboflow",
+      "particion_original": "valid",
+      "grupo_original": "green_36_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "valid/images/green_444_jpg.rf.ec61038fccdc7e673edd53d560c1b7d8.jpg",
+      "fuente": "roboflow",
+      "particion_original": "valid",
+      "grupo_original": "green_444_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "valid/images/red_126_jpg.rf.96cec9ed0058e20b7dcdbf4dd119f4f4.jpg",
+      "fuente": "roboflow",
+      "particion_original": "valid",
+      "grupo_original": "red_126_jpg",
+      "tipo": "automovil_rojo",
+      "recuadros": 1
+    },
+    {
+      "imagen": "valid/images/red_1639_jpg.rf.5a9f21f3c19f61586d5bc8677fde5610.jpg",
+      "fuente": "roboflow",
+      "particion_original": "valid",
+      "grupo_original": "red_1639_jpg",
+      "tipo": "vehiculo_fuera_de_clase",
+      "recuadros": 0
+    },
+    {
+      "imagen": "valid/images/red_1660_jpg.rf.80d4aa968bc5c1543b2d625ccbfd50e9.jpg",
+      "fuente": "roboflow",
+      "particion_original": "valid",
+      "grupo_original": "red_1660_jpg",
+      "tipo": "vehiculo_fuera_de_clase",
+      "recuadros": 0
+    },
+    {
+      "imagen": "valid/images/red_1702_jpg.rf.13bb178c9aad9a4466912c5ba16360b6.jpg",
+      "fuente": "roboflow",
+      "particion_original": "valid",
+      "grupo_original": "red_1702_jpg",
+      "tipo": "automovil_rojo",
+      "recuadros": 1
+    },
+    {
+      "imagen": "valid/images/red_1754_jpg.rf.4bcc32e0796c057c6cfe18501cb7f505.jpg",
+      "fuente": "roboflow",
+      "particion_original": "valid",
+      "grupo_original": "red_1754_jpg",
+      "tipo": "automovil_rojo",
+      "recuadros": 1
+    },
+    {
+      "imagen": "valid/images/red_1794_jpg.rf.6b76e89f9500f9504beed74200a6f02a.jpg",
+      "fuente": "roboflow",
+      "particion_original": "valid",
+      "grupo_original": "red_1794_jpg",
+      "tipo": "automovil_rojo",
+      "recuadros": 1
+    },
+    {
+      "imagen": "valid/images/red_1809_jpg.rf.2fe0aabe896e6fd2ca4e62c091842bc7.jpg",
+      "fuente": "roboflow",
+      "particion_original": "valid",
+      "grupo_original": "red_1809_jpg",
+      "tipo": "automovil_rojo",
+      "recuadros": 1
+    },
+    {
+      "imagen": "valid/images/red_1842_jpg.rf.ba982e3221bc97ee908ba7cbdedfdc39.jpg",
+      "fuente": "roboflow",
+      "particion_original": "valid",
+      "grupo_original": "red_1842_jpg",
+      "tipo": "automovil_rojo",
+      "recuadros": 1
+    },
+    {
+      "imagen": "valid/images/red_1861_jpg.rf.f29545d670771a10b7aa67d68bf05211.jpg",
+      "fuente": "roboflow",
+      "particion_original": "valid",
+      "grupo_original": "red_1861_jpg",
+      "tipo": "vehiculo_fuera_de_clase",
+      "recuadros": 0
+    },
+    {
+      "imagen": "valid/images/red_1866_jpg.rf.03cec098be1c453adc895244ac56acb3.jpg",
+      "fuente": "roboflow",
+      "particion_original": "valid",
+      "grupo_original": "red_1866_jpg",
+      "tipo": "automovil_rojo",
+      "recuadros": 1
+    },
+    {
+      "imagen": "valid/images/white_1004_jpg.rf.68ec9a8e6c2e2c4068f7a2ab2c582953.jpg",
+      "fuente": "roboflow",
+      "particion_original": "valid",
+      "grupo_original": "white_1004_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "valid/images/white_1046_jpg.rf.e908c11bd6dbeacf765c125faaf77814.jpg",
+      "fuente": "roboflow",
+      "particion_original": "valid",
+      "grupo_original": "white_1046_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "valid/images/white_1098_jpg.rf.8eba553c9301f4eee23a123f49078611.jpg",
+      "fuente": "roboflow",
+      "particion_original": "valid",
+      "grupo_original": "white_1098_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "valid/images/white_1157_jpg.rf.f4c9adb562161679e91016e104c68dc6.jpg",
+      "fuente": "roboflow",
+      "particion_original": "valid",
+      "grupo_original": "white_1157_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "valid/images/white_1183_jpg.rf.98192349933fec5935655cfb5a06b1fa.jpg",
+      "fuente": "roboflow",
+      "particion_original": "valid",
+      "grupo_original": "white_1183_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "valid/images/yellow_148_jpg.rf.db39b86ca34755f12f0830556c369ef3.jpg",
+      "fuente": "roboflow",
+      "particion_original": "valid",
+      "grupo_original": "yellow_148_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "valid/images/yellow_168_jpg.rf.36fb73e96489476924ce666175225361.jpg",
+      "fuente": "roboflow",
+      "particion_original": "valid",
+      "grupo_original": "yellow_168_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "valid/images/yellow_191_jpg.rf.34c7eb4ec6b6ca83148ea4d8abd85e3d.jpg",
+      "fuente": "roboflow",
+      "particion_original": "valid",
+      "grupo_original": "yellow_191_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    },
+    {
+      "imagen": "valid/images/yellow_206_jpg.rf.2b4c5fd72cc211b5edb8af71d611cbb6.jpg",
+      "fuente": "roboflow",
+      "particion_original": "valid",
+      "grupo_original": "yellow_206_jpg",
+      "tipo": "otro_color",
+      "recuadros": 0
+    }
+  ],
+  "totales": {
+    "train": {
+      "vehiculo_fuera_de_clase": 25,
+      "automovil_rojo": 87,
+      "otro_color": 119
+    },
+    "test": {
+      "automovil_rojo": 11,
+      "vehiculo_fuera_de_clase": 3,
+      "otro_color": 41
+    },
+    "valid": {
+      "vehiculo_fuera_de_clase": 6,
+      "automovil_rojo": 8,
+      "otro_color": 58
+    }
+  }
+}
